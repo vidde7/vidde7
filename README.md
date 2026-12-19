@@ -46,7 +46,3 @@
   <img src="https://github-readme-stats.vercel.app/api?username=vidde7&show_icons=true&bg_color=0d1117&title_color=f0f6fc&icon_color=58a6ff&text_color=8b949e&border_color=21262d" alt="GitHub stats" height="165" />
   <img src="https://streak-stats.demolab.com/?user=vidde7&background=0D1117&border=21262D&ring=58A6FF&fire=58A6FF&currStreakLabel=F0F6FC&sideLabels=8B949E&currStreakNum=F0F6FC&sideNums=F0F6FC&dates=6E7681" alt="GitHub streak" height="165" />
 </p>
-
-<p align="left">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=vidde7&bg_color=0d1117&color=8b949e&line=58a6ff&point=f0f6fc&area=true&area_color=58a6ff&hide_border=false&custom_title=Contribution%20Activity" alt="Activity graph" />
-</p>
