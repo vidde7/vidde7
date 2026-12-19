@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="./assets/masthead.svg" alt="vidde7" width="100%" />
-</p>
-
 ### Organization
 
 <table>
@@ -19,17 +15,6 @@
     </td>
   </tr>
 </table>
-
-### Public Projects
-
-<p align="left">
-  <a href="https://github.com/vidde7/lapserv">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=vidde7&repo=lapserv&bg_color=0d1117&title_color=f0f6fc&icon_color=58a6ff&text_color=8b949e&border_color=21262d" alt="lapserv" />
-  </a>
-  <a href="https://github.com/vidde7/terminal-website">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=vidde7&repo=terminal-website&bg_color=0d1117&title_color=f0f6fc&icon_color=58a6ff&text_color=8b949e&border_color=21262d" alt="terminal-website" />
-  </a>
-</p>
 
 ### Activity
 
