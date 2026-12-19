@@ -1,0 +1,69 @@
+<svg width="860" height="170" viewBox="0 0 860 170" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- Horizontal edge fade mask so waves dissolve smoothly at both edges -->
+    <linearGradient id="edgeFade" x1="0" y1="0" x2="860" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="white" stop-opacity="0"/>
+      <stop offset="16%" stop-color="white" stop-opacity="1"/>
+      <stop offset="84%" stop-color="white" stop-opacity="1"/>
+      <stop offset="100%" stop-color="white" stop-opacity="0"/>
+    </linearGradient>
+    <mask id="waveMask">
+      <rect x="0" y="0" width="860" height="170" fill="url(#edgeFade)"/>
+    </mask>
+
+    <!-- Soft glow behind center typography -->
+    <radialGradient id="centerGlow" cx="430" cy="82" r="210" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#58a6ff" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#58a6ff" stop-opacity="0"/>
+    </radialGradient>
+
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif; }
+      .mono { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+      .title { font-size: 46px; font-weight: 700; fill: #f0f6fc; letter-spacing: -1.5px; }
+      .sub { font-size: 13px; font-weight: 400; fill: #8b949e; letter-spacing: 0.6px; }
+      .dot { fill: #58a6ff; }
+
+      .w1 { animation: driftA 11s linear infinite; }
+      .w2 { animation: driftA 16s linear infinite reverse; }
+      .w3 { animation: driftB 21s linear infinite; }
+
+      @keyframes driftA {
+        from { transform: translateX(0px); }
+        to   { transform: translateX(-430px); }
+      }
+      @keyframes driftB {
+        from { transform: translateX(-430px); }
+        to   { transform: translateX(0px); }
+      }
+    </style>
+  </defs>
+
+  <!-- Subtle ambient glow (no box, no border, transparent canvas) -->
+  <ellipse cx="430" cy="82" rx="260" ry="70" fill="url(#centerGlow)"/>
+
+  <!-- Animated Waveform Layer -->
+  <g mask="url(#waveMask)">
+    <!-- Wave 1: Crisp ice-blue primary sine wave (period 430px) -->
+    <g class="w1">
+      <path d="M 0 96 C 107.5 64, 107.5 64, 215 96 C 322.5 128, 322.5 128, 430 96 C 537.5 64, 537.5 64, 645 96 C 752.5 128, 752.5 128, 860 96 C 967.5 64, 967.5 64, 1075 96 C 1182.5 128, 1182.5 128, 1290 96"
+            stroke="#58a6ff" stroke-opacity="0.42" stroke-width="1.6" fill="none"/>
+    </g>
+
+    <!-- Wave 2: Subtle silver secondary wave (period 430px, reverse) -->
+    <g class="w2">
+      <path d="M 0 104 C 107.5 128, 107.5 128, 215 104 C 322.5 80, 322.5 80, 430 104 C 537.5 128, 537.5 128, 645 104 C 752.5 80, 752.5 80, 860 104 C 967.5 128, 967.5 128, 1075 104 C 1182.5 80, 1182.5 80, 1290 104"
+            stroke="#e6edf3" stroke-opacity="0.18" stroke-width="1.2" fill="none"/>
+    </g>
+
+    <!-- Wave 3: Ultra-fine muted indigo harmonic (period 430px) -->
+    <g class="w3">
+      <path d="M 0 88 C 107.5 110, 107.5 110, 215 88 C 322.5 66, 322.5 66, 430 88 C 537.5 110, 537.5 110, 645 88 C 752.5 66, 752.5 66, 860 88 C 967.5 110, 967.5 110, 1075 88 C 1182.5 66, 1182.5 66, 1290 88"
+            stroke="#818cf8" stroke-opacity="0.22" stroke-width="1" fill="none"/>
+    </g>
+  </g>
+
+  <!-- Centered Minimal Typography -->
+  <text x="430" y="78" text-anchor="middle" class="sans title">vidde7<tspan class="dot">.</tspan></text>
+  <text x="430" y="106" text-anchor="middle" class="mono sub">Senior Prompt Engineer  ·  kruxdevelopment</text>
+</svg>
