@@ -50,3 +50,7 @@
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=vidde7&theme=tokyonight&hide_border=true" alt="vidde7's GitHub streak" />
 </p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=vidde7&theme=tokyo-night&hide_border=true&area=true" alt="vidde7's activity graph" />
+</p>
