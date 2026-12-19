@@ -46,3 +46,7 @@
   <img src="https://github-readme-stats.vercel.app/api?username=vidde7&show_icons=true&hide_border=true&theme=tokyonight" alt="vidde7's GitHub stats" height="170" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=vidde7&layout=compact&hide_border=true&theme=tokyonight" alt="vidde7's top languages" height="170" />
 </p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=vidde7&theme=tokyonight&hide_border=true" alt="vidde7's GitHub streak" />
+</p>
