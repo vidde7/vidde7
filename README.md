@@ -2,6 +2,12 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f2937,100:3b82f6&height=180&section=header&text=vidde7&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Senior%20Prompt%20Engineer&descAlignY=60&descSize=18" alt="vidde7 banner" />
 </p>
 
+<p align="center">
+  <img src="https://img.shields.io/github/followers/vidde7?style=for-the-badge&color=3b82f6&labelColor=0d1117" alt="Followers" />
+  <img src="https://img.shields.io/badge/Role-Senior%20Prompt%20Engineer-6366f1?style=for-the-badge&labelColor=0d1117" alt="Role" />
+  <img src="https://img.shields.io/badge/Focus-Rust%20%7C%20AI%20%7C%20Web-10b981?style=for-the-badge&labelColor=0d1117" alt="Focus" />
+</p>
+
 ## GitHub Stats
 
 <p align="center">
