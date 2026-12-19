@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/hero.svg" alt="vidde7" width="100%" />
+  <img src="./assets/wave-hero.svg" alt="vidde7" width="100%" />
 </p>
 
 <p align="center">
