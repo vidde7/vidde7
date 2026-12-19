@@ -8,6 +8,12 @@
   <img src="https://img.shields.io/badge/Focus-Rust%20%7C%20AI%20%7C%20Web-10b981?style=for-the-badge&labelColor=0d1117" alt="Focus" />
 </p>
 
+## About Me
+
+- Building fast native Windows utilities and control planes in **Rust**
+- Designing AI workflows, MCP servers, and **prompt engineering** systems
+- Crafting minimal, responsive **web interfaces** and developer tools
+
 ## GitHub Stats
 
 <p align="center">
