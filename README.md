@@ -27,6 +27,13 @@
   <img src="https://img.shields.io/badge/MCP-111827?style=for-the-badge&logo=anthropic&logoColor=white" alt="MCP" />
 </p>
 
+## Featured Projects
+
+| Project | Description | Stack |
+| :--- | :--- | :--- |
+| **[lapserv](https://github.com/vidde7/lapserv)** | Self-contained Windows 11 Server / User Mode controller with a native WebView2 desktop app, web admin dashboard, and MCP + OpenAPI control plane. | Rust, JavaScript, HTML/CSS |
+| **[terminal-website](https://github.com/vidde7/terminal-website)** | Minimalist interactive terminal-themed portfolio website. | JavaScript, HTML, CSS |
+
 ## GitHub Stats
 
 <p align="center">
