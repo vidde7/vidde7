@@ -1,61 +1,37 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f2937,100:3b82f6&height=180&section=header&text=vidde7&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Senior%20Prompt%20Engineer&descAlignY=60&descSize=18" alt="vidde7 banner" />
+<p align="left">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3200&pause=1200&color=00FF41&background=0D111700&center=false&vCenter=true&width=520&lines=%3E+whoami+%E2%80%94+vidde7;senior+prompt+engineer;rust+%2F%2F+systems+%2F%2F+ai+%2F%2F+web" alt="vidde7 terminal prompt" />
 </p>
 
-<p align="center">
-  <img src="https://img.shields.io/github/followers/vidde7?style=for-the-badge&color=3b82f6&labelColor=0d1117" alt="Followers" />
-  <img src="https://img.shields.io/github/stars/vidde7?affiliations=OWNER&style=for-the-badge&color=f59e0b&labelColor=0d1117" alt="Stars" />
-  <img src="https://img.shields.io/badge/Role-Senior%20Prompt%20Engineer-6366f1?style=for-the-badge&labelColor=0d1117" alt="Role" />
-  <img src="https://img.shields.io/badge/Focus-Rust%20%7C%20AI%20%7C%20Web-10b981?style=for-the-badge&labelColor=0d1117" alt="Focus" />
-</p>
-
-## About Me
-
-- Building fast native Windows utilities and control planes in **Rust**
-- Designing AI workflows, MCP servers, and **prompt engineering** systems
-- Crafting minimal, responsive **web interfaces** and developer tools
-
-## Tech Stack
+```bash
+$ cat profile.conf
+USER="vidde7"
+ROLE="Senior Prompt Engineer"
+FOCUS="native rust utilities, ai/mcp control planes, minimal web interfaces"
+OS="Windows 11"
+```
 
 <p align="left">
-  <img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white" alt="Rust" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Windows" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/OpenAPI-6BA539?style=for-the-badge&logo=openapiinitiative&logoColor=white" alt="OpenAPI" />
-  <img src="https://img.shields.io/badge/MCP-111827?style=for-the-badge&logo=anthropic&logoColor=white" alt="MCP" />
+  <img src="https://img.shields.io/badge/Rust-0d1117?style=flat-square&logo=rust&logoColor=00ff41" alt="Rust" />
+  <img src="https://img.shields.io/badge/JavaScript-0d1117?style=flat-square&logo=javascript&logoColor=00ff41" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/HTML5-0d1117?style=flat-square&logo=html5&logoColor=00ff41" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-0d1117?style=flat-square&logo=css3&logoColor=00ff41" alt="CSS3" />
+  <img src="https://img.shields.io/badge/OpenAPI-0d1117?style=flat-square&logo=openapiinitiative&logoColor=00ff41" alt="OpenAPI" />
+  <img src="https://img.shields.io/badge/MCP-0d1117?style=flat-square&logo=anthropic&logoColor=00ff41" alt="MCP" />
+  <img src="https://img.shields.io/badge/Git-0d1117?style=flat-square&logo=git&logoColor=00ff41" alt="Git" />
 </p>
 
-## Featured Projects
+### `./projects`
 
-| Project | Description | Stack |
-| :--- | :--- | :--- |
-| **[lapserv](https://github.com/vidde7/lapserv)** | Self-contained Windows 11 Server / User Mode controller with a native WebView2 desktop app, web admin dashboard, and MCP + OpenAPI control plane. | Rust, JavaScript, HTML/CSS |
-| **[terminal-website](https://github.com/vidde7/terminal-website)** | Minimalist interactive terminal-themed portfolio website. | JavaScript, HTML, CSS |
+- **[`lapserv`](https://github.com/vidde7/lapserv)** — Rust Windows 11 Server/User Mode controller, native WebView2 app, web dashboard & MCP/OpenAPI control plane.
+- **[`terminal-website`](https://github.com/vidde7/terminal-website)** — Minimal interactive terminal-themed portfolio.
 
-## Trophies
+### `./telemetry`
 
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=vidde7&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&row=1&column=6" alt="vidde7's GitHub trophies" />
+<p align="left">
+  <img src="https://github-readme-stats.vercel.app/api?username=vidde7&show_icons=true&bg_color=0d1117&title_color=00ff41&icon_color=00ff41&text_color=c9d1d9&border_color=21262d" alt="GitHub stats" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=vidde7&layout=compact&bg_color=0d1117&title_color=00ff41&text_color=c9d1d9&border_color=21262d" alt="Top languages" height="165" />
 </p>
 
-## GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=vidde7&show_icons=true&hide_border=true&theme=tokyonight" alt="vidde7's GitHub stats" height="170" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=vidde7&layout=compact&hide_border=true&theme=tokyonight" alt="vidde7's top languages" height="170" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=vidde7&theme=tokyonight&hide_border=true" alt="vidde7's GitHub streak" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=vidde7&theme=tokyo-night&hide_border=true&area=true" alt="vidde7's activity graph" />
-</p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:3b82f6,50:1f2937,100:0d1117&height=100&section=footer" alt="footer wave" />
+<p align="left">
+  <img src="https://streak-stats.demolab.com/?user=vidde7&background=0D1117&border=21262D&ring=00FF41&fire=00FF41&currStreakLabel=00FF41&sideLabels=C9D1D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E" alt="GitHub streak" height="165" />
 </p>
