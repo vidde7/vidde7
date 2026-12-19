@@ -4,6 +4,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/github/followers/vidde7?style=for-the-badge&color=3b82f6&labelColor=0d1117" alt="Followers" />
+  <img src="https://img.shields.io/github/stars/vidde7?affiliations=OWNER&style=for-the-badge&color=f59e0b&labelColor=0d1117" alt="Stars" />
   <img src="https://img.shields.io/badge/Role-Senior%20Prompt%20Engineer-6366f1?style=for-the-badge&labelColor=0d1117" alt="Role" />
   <img src="https://img.shields.io/badge/Focus-Rust%20%7C%20AI%20%7C%20Web-10b981?style=for-the-badge&labelColor=0d1117" alt="Focus" />
 </p>
