@@ -54,3 +54,7 @@
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=vidde7&theme=tokyo-night&hide_border=true&area=true" alt="vidde7's activity graph" />
 </p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:3b82f6,50:1f2937,100:0d1117&height=100&section=footer" alt="footer wave" />
+</p>
