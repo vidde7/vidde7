@@ -34,6 +34,12 @@
 | **[lapserv](https://github.com/vidde7/lapserv)** | Self-contained Windows 11 Server / User Mode controller with a native WebView2 desktop app, web admin dashboard, and MCP + OpenAPI control plane. | Rust, JavaScript, HTML/CSS |
 | **[terminal-website](https://github.com/vidde7/terminal-website)** | Minimalist interactive terminal-themed portfolio website. | JavaScript, HTML, CSS |
 
+## Trophies
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=vidde7&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&row=1&column=6" alt="vidde7's GitHub trophies" />
+</p>
+
 ## GitHub Stats
 
 <p align="center">
