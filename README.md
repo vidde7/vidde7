@@ -44,3 +44,7 @@
   <img src="./assets/stats.svg" alt="GitHub stats" height="165" />
   <img src="./assets/languages.svg" alt="Top languages" height="165" />
 </p>
+
+<p align="left">
+  <img src="./assets/vscode-meme.webp" width="380" alt="Visual Studio Code" />
+</p>
