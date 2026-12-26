@@ -20,8 +20,8 @@
 
   <g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" text-anchor="middle">
     <circle cx="333" cy="78" r="28" fill="none" stroke="#21262d" stroke-width="4"/>
-    <circle cx="333" cy="78" r="28" fill="none" stroke="#58a6ff" stroke-width="4" stroke-dasharray="176" stroke-dashoffset="0"/>
-    <text x="333" y="84" fill="#f0f6fc" font-size="20" font-weight="700">7</text>
+    <circle cx="333" cy="78" r="28" fill="none" stroke="#58a6ff" stroke-width="4" stroke-dasharray="176" stroke-dashoffset="176"/>
+    <text x="333" y="84" fill="#f0f6fc" font-size="20" font-weight="700">0</text>
     <text x="333" y="124" fill="#58a6ff" font-size="12" font-weight="600">Current Streak</text>
     <text x="333" y="142" fill="#8b949e" font-size="11">Longest: 7 days</text>
   </g>
